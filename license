@@ -1,0 +1,14 @@
+# PrinceX Suite - lisans kayıt listesi
+#
+# Uygulama yalnızca cihazı bu listede kayıtlıysa çalışır. Her satır bir cihazdır.
+#
+# Satır biçimi (ikisinden biri):
+#   <kayıt kodu>                 Önerilen. 64 haneli kod; uygulamanın "Bu cihaz kayıtlı değil" ekranında
+#                                ve Ayarlar > Lisans bölümünde görünür ("Kopyala" ile alınır).
+#   <HWID> <lisans anahtarı>     Düz yazım. Bu depo herkese açık olduğu için anahtarın içindeki
+#                                müşteri adı ve e-postası da herkese görünür; mümkünse kodu kullanın.
+#
+# '#' işaretinden sonrası açıklamadır (ör. kimin cihazı olduğu).
+# Bir satırı silmek o cihazın lisansını iptal eder: açık uygulamalarda en geç 6 saat,
+# internete bağlı olmayan cihazlarda en geç 7 gün içinde geçerli olur.
+
